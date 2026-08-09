@@ -57,3 +57,13 @@ img {
     width: 300px;
     border-radius: 20px;
 }
+.main-parent{
+    text-align: center;
+    font-size: 70px;
+}
+.main-paragraph{
+    text-align: justify;
+    font-size: 20px;
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
